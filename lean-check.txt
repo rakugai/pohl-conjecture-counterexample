@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+'Pohl.no_four' does not depend on any axioms
+'Pohl.no_nine' does not depend on any axioms
+'Pohl.counterexample' depends on axioms: [propext, Quot.sound]
+'Pohl.pohl_false' depends on axioms: [propext, Quot.sound]
+Exit code 0

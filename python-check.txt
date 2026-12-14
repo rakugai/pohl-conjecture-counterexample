@@ -1,0 +1,17 @@
+k=1  step=1  ordered factors=32  paths=31  endpoints=31
+k=1  step=2  ordered factors=64  paths=22  endpoints=22
+k=1  step=3  ordered factors=64  paths=18  endpoints=14
+k=1  step=4  ordered factors=96  paths=1  endpoints=1
+k=1  step=5  ordered factors=48  paths=1  endpoints=1
+k=1  step=6  ordered factors=128  paths=1  endpoints=1
+k=1  step=7  ordered factors=64  paths=1  endpoints=1
+k=1  step=8  ordered factors=128  paths=1  endpoints=1
+k=1  step=9  ordered factors=96  paths=0  endpoints=0
+k=2  step=1  ordered factors=32  paths=30  endpoints=30
+  smaller coordinates: [5, 97, 197, 443, 485, 985, 2215, 2999, 14995, 19109, 42971, 87271, 95545, 214855, 290903]
+k=2  step=2  ordered factors=64  paths=22  endpoints=22
+  smaller coordinates: [485, 886, 2999, 4430, 19109, 29990, 95545, 174542, 290903, 429710, 436355]
+k=2  step=3  ordered factors=64  paths=18  endpoints=14
+  smaller coordinates: [591, 985, 42971, 128913, 214855, 436355, 590803]
+k=2  step=4  ordered factors=96  paths=0  endpoints=0
+PASS: A400007(126936978565) = 8 > 2 * 3 + 1 = 7, A400943(126936978565) = 3.

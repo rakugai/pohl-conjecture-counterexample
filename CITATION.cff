@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the archived preprint."
+title: "A counterexample to the one-sided divisor diversity conjecture"
+authors:
+  - family-names: Guo
+    given-names: Yirui
+    affiliation: Shandong Technology and Business University
+doi: 10.5281/zenodo.25191048
+date-released: 2026-12-14
+license: CC-BY-4.0
