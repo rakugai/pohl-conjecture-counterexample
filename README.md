@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25191048.svg)](https://doi.org/10.5281/zenodo.25191048)
 
-**Guo Yirui** · Shandong Technology and Business University · 14 December 2026
+**Guo Yirui** · Shandong Technology and Business University · 14 December 2026 · [ORCID 0009-0006-6142-7827](https://orcid.org/0009-0006-6142-7827)
 
 [English preprint](Guo-EN.pdf) · [中文论文](Guo-ZH.pdf) · [Archived version](https://zenodo.org/records/25191048)
 
